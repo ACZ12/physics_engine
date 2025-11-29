@@ -1,0 +1,12 @@
+# Visual Studio
+.vs/
+
+# Build output
+bin/
+obj/
+
+# User and workspace files
+*.user
+*.suo
+*.userosscache
+*.vcxproj.user
